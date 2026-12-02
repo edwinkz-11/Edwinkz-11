@@ -42,25 +42,7 @@ I don't just write code, I build things that actually work. From the database to
 | [**Bpp-Rouata**](https://github.com/edwinkz-11/Bpp-Rouata) | Website and admin dashboard for an agricultural extension office: activities, commodities, news, documents, and an area map | Laravel, Blade, Bootstrap, Leaflet, MySQL |
 | [**TegalWaton**](https://github.com/edwinkz-11/TegalWaton) | Village information website with an admin panel for managing content, in Indonesian and English | PHP, PDO, Tailwind CSS |
 
-More work lives in my [repositories](https://github.com/edwinkz-11?tab=repositories).
-
----
-
-### Contribution game
-
-A snake that eats my contribution graph, regenerated automatically every 12 hours.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edwinkz-11/Edwinkz-11/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/edwinkz-11/Edwinkz-11/output/github-contribution-grid-snake.svg">
-    <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/edwinkz-11/Edwinkz-11/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</div>
-
-### Contribution blocks
-
-My contributions as a 3D block city. Taller towers mean busier days.
+More work lives in my [repositories](https://github.com/edwinkz-11?tab=repositories)
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%">
